@@ -1,0 +1,6 @@
+apiVersion: v2
+name: survey-agent-app
+description: 3-Pod Agentic Survey System with AWS RDS
+type: application
+version: 1.0.0
+appVersion: "1.0.0"

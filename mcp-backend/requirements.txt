@@ -1,0 +1,6 @@
+sqlmodel
+pymysql
+cryptography
+fastmcp
+starlette
+uvicorn

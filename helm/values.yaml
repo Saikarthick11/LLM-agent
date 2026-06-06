@@ -1,0 +1,34 @@
+# Global database and API settings
+global:
+  databaseUrl: "mysql+pymysql://admin:Swesai%259702@swe-project-db.ctjzkt5fpkww.us-east-1.rds.amazonaws.com:3306/survey_db"
+  googleApiKey: "AIzaSyACrpmXkm8n7FMTIxNrPo6wGnO6-u1Qedc"
+
+frontend:
+  replicaCount: 1
+  image:
+    repository: saik11/frontend
+    tag: "1.2"
+    pullPolicy: Always
+  service:
+    type: NodePort
+    port: 80
+
+agent:
+  replicaCount: 1
+  image:
+    repository: saik11/agent
+    tag: "2.9"
+    pullPolicy: Always
+  service:
+    type: NodePort 
+    port: 8000
+
+backend:
+  replicaCount: 1
+  image:
+    repository: saik11/backend
+    tag: "1.3"
+    pullPolicy: Always
+  service:
+    type: ClusterIP
+    port: 8001
