@@ -1,7 +1,7 @@
 # Global database and API settings
 global:
   databaseUrl: "mysql+pymysql://admin:Swesai%259702@swe-project-db.ctjzkt5fpkww.us-east-1.rds.amazonaws.com:3306/survey_db"
-  googleApiKey: "AIzaSyACrpmXkm8n7FMTIxNrPo6wGnO6-u1Qedc"
+  googleApiKey: 
 
 frontend:
   replicaCount: 1
